@@ -1,0 +1,9 @@
+Write-up: The official website of Cinema del Massi has just been put back online after a mysterious 	  technical incident.
+
+	  The staff swear that everything is working properly… but something doesn’t seem right.
+
+	  Browsing through the pages, everything looks normal, yet some service files may have been 	  accidentally left accessible.
+
+	  “In case of problems, consult cinema.txt before contacting the administrator.”
+
+Link: https://6971651131fff14fbadfdc02--glittery-elf-2a650b.netlify.app/

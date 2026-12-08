@@ -1,0 +1,3 @@
+Write-up: To access my website, you need to send a request.
+
+Link: https://ctfget.infinityfree.me/?i=1

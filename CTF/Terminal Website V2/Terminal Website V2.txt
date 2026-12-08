@@ -1,0 +1,2 @@
+Write-Up: I'm trying to access my website, but I can't get in. To make matters worse, my mischievous 	  friend has made things even harder.
+

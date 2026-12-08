@@ -1,0 +1,7 @@
+Write-up: A researcher known online as deathstatic suddenly disappeared from his hotel room. The last 	  thing he left behind was this photo of his room, taken at the desk next to the TV.
+
+	  Written on the back is a strange message: “lookcloser.”
+
+	  His research focused on the spread of illegal information across the dark web, the concept of 	  disappearance, and the idea that nothing ever truly disappears.
+
+	  Can you follow the signal and discover what he left behind?

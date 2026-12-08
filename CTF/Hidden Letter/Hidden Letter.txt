@@ -1,0 +1,1 @@
+Write-Up: I was given a network traffic capture, but it doesn't seem to contain anything useful. By 	  taking a closer look at the packets, you might find something hidden inside them. Can you 	  uncover the secret content?
